@@ -1,0 +1,145 @@
+body{
+  font-family:Poppins,sans-serif;
+  margin:0;
+  background:#f4f6f8;
+}
+
+/* LOGIN */
+
+.login-page{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.login-card{
+  width:320px;
+  padding:25px;
+  background:white;
+  border-radius:10px;
+  box-shadow:0 4px 12px rgba(0,0,0,0.1);
+  text-align:center;
+}
+
+.login-card input{
+  width:90%;
+  padding:10px;
+  margin-bottom:15px;
+}
+
+.login-card button{
+  width:100%;
+  padding:10px;
+  background:#111827;
+  color:white;
+  border:none;
+  border-radius:6px;
+}
+
+/* DASHBOARD */
+
+.dashboard{
+  text-align:center;
+  margin-top:120px;
+}
+
+.appTitle{
+  font-size:40px;
+}
+
+.actionContainer{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+
+.actionCard{
+  width:200px;
+  padding:25px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 6px 15px rgba(0,0,0,0.1);
+  cursor:pointer;
+}
+
+/* GIVE RIDE */
+
+.giveRideContainer{
+  width:380px;
+  margin:100px auto;
+  background:white;
+  padding:30px;
+  border-radius:12px;
+}
+
+.inputField{
+  width:100%;
+  padding:10px;
+  margin-bottom:12px;
+}
+
+.createRideBtn{
+  width:100%;
+  padding:10px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:6px;
+}
+
+.backBtn{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+}
+
+/* TAKE RIDE */
+
+.takeRidePage{
+  width:500px;
+  margin:80px auto;
+}
+
+/* RIDE CARD */
+
+.rideCard{
+  background:white;
+  padding:20px;
+  border-radius:10px;
+  margin-bottom:15px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.rideHeader{
+  display:flex;
+  gap:10px;
+}
+
+.driverAvatar{
+  width:40px;
+  height:40px;
+  background:#2563eb;
+  color:white;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+}
+
+.route{
+  margin:10px 0;
+}
+
+.rideFooter{
+  display:flex;
+  justify-content:space-between;
+}
+
+.joinBtn{
+  background:#2563eb;
+  color:white;
+  border:none;
+  padding:6px 12px;
+  border-radius:6px;
+}
